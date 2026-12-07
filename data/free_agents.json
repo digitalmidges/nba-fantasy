@@ -25,30 +25,6 @@
  },
  {
   "rank_by_pct_rostered": 2,
-  "player": "Mikal Bridges",
-  "injury": null,
-  "nba_team": "NY",
-  "position": "SF, SG",
-  "status": "FA",
-  "MIN": 28.2,
-  "FGM": 4.0,
-  "FGA": 9.2,
-  "FTM": 0.3,
-  "FTA": 0.4,
-  "3PM": 1.3,
-  "REB": 3.7,
-  "AST": 2.5,
-  "STL": 1.0,
-  "BLK": 0.6,
-  "TO": 1.5,
-  "PTS": 9.6,
-  "pct_rostered": 76.0,
-  "pct_change": -0.4,
-  "fpts_tot": 476.0,
-  "fpts_avg": 21.6
- },
- {
-  "rank_by_pct_rostered": 3,
   "player": "RJ Barrett",
   "injury": "O",
   "nba_team": "TOR",
@@ -72,7 +48,7 @@
   "fpts_avg": 32.8
  },
  {
-  "rank_by_pct_rostered": 4,
+  "rank_by_pct_rostered": 3,
   "player": "Alex Sarr",
   "injury": null,
   "nba_team": "WSH",
@@ -96,7 +72,7 @@
   "fpts_avg": 23.7
  },
  {
-  "rank_by_pct_rostered": 5,
+  "rank_by_pct_rostered": 4,
   "player": "Matas Buzelis",
   "injury": null,
   "nba_team": "CHI",
@@ -120,7 +96,7 @@
   "fpts_avg": 25.9
  },
  {
-  "rank_by_pct_rostered": 6,
+  "rank_by_pct_rostered": 5,
   "player": "Rudy Gobert",
   "injury": "DTD",
   "nba_team": "MIN",
@@ -144,7 +120,7 @@
   "fpts_avg": 21.9
  },
  {
-  "rank_by_pct_rostered": 7,
+  "rank_by_pct_rostered": 6,
   "player": "Ivica Zubac",
   "injury": null,
   "nba_team": "IND",
@@ -168,7 +144,7 @@
   "fpts_avg": 23.2
  },
  {
-  "rank_by_pct_rostered": 8,
+  "rank_by_pct_rostered": 7,
   "player": "Ajay Mitchell",
   "injury": "DTD",
   "nba_team": "OKC",
@@ -192,7 +168,7 @@
   "fpts_avg": 29.5
  },
  {
-  "rank_by_pct_rostered": 9,
+  "rank_by_pct_rostered": 8,
   "player": "Payton Pritchard",
   "injury": null,
   "nba_team": "BOS",
@@ -216,7 +192,7 @@
   "fpts_avg": 24.0
  },
  {
-  "rank_by_pct_rostered": 10,
+  "rank_by_pct_rostered": 9,
   "player": "Derik Queen",
   "injury": null,
   "nba_team": "NO",
@@ -240,7 +216,7 @@
   "fpts_avg": 26.7
  },
  {
-  "rank_by_pct_rostered": 11,
+  "rank_by_pct_rostered": 10,
   "player": "Andrew Nembhard",
   "injury": null,
   "nba_team": "IND",
@@ -264,7 +240,7 @@
   "fpts_avg": 30.3
  },
  {
-  "rank_by_pct_rostered": 12,
+  "rank_by_pct_rostered": 11,
   "player": "Jonathan Kuminga",
   "injury": null,
   "nba_team": "MIN",
@@ -288,7 +264,7 @@
   "fpts_avg": 25.1
  },
  {
-  "rank_by_pct_rostered": 13,
+  "rank_by_pct_rostered": 12,
   "player": "Isaiah Hartenstein",
   "injury": null,
   "nba_team": "OKC",
@@ -312,7 +288,7 @@
   "fpts_avg": 26.8
  },
  {
-  "rank_by_pct_rostered": 14,
+  "rank_by_pct_rostered": 13,
   "player": "Christian Braun",
   "injury": null,
   "nba_team": "DEN",
@@ -336,7 +312,7 @@
   "fpts_avg": 28.6
  },
  {
-  "rank_by_pct_rostered": 15,
+  "rank_by_pct_rostered": 14,
   "player": "Anthony Black",
   "injury": null,
   "nba_team": "ORL",
@@ -360,7 +336,7 @@
   "fpts_avg": 32.4
  },
  {
-  "rank_by_pct_rostered": 16,
+  "rank_by_pct_rostered": 15,
   "player": "Jalen Green",
   "injury": "DTD",
   "nba_team": "NO",
@@ -384,7 +360,7 @@
   "fpts_avg": 23.1
  },
  {
-  "rank_by_pct_rostered": 17,
+  "rank_by_pct_rostered": 16,
   "player": "John Collins",
   "injury": null,
   "nba_team": "DET",
@@ -408,7 +384,7 @@
   "fpts_avg": 19.8
  },
  {
-  "rank_by_pct_rostered": 18,
+  "rank_by_pct_rostered": 17,
   "player": "Ryan Rollins",
   "injury": null,
   "nba_team": "MIL",
@@ -432,7 +408,7 @@
   "fpts_avg": 24.1
  },
  {
-  "rank_by_pct_rostered": 19,
+  "rank_by_pct_rostered": 18,
   "player": "Jaime Jaquez Jr.",
   "injury": null,
   "nba_team": "MIL",
@@ -456,7 +432,7 @@
   "fpts_avg": 24.2
  },
  {
-  "rank_by_pct_rostered": 20,
+  "rank_by_pct_rostered": 19,
   "player": "Reed Sheppard",
   "injury": null,
   "nba_team": "HOU",
@@ -480,7 +456,7 @@
   "fpts_avg": 19.2
  },
  {
-  "rank_by_pct_rostered": 21,
+  "rank_by_pct_rostered": 20,
   "player": "DeMar DeRozan",
   "injury": null,
   "nba_team": "DEN",
@@ -504,7 +480,7 @@
   "fpts_avg": 12.8
  },
  {
-  "rank_by_pct_rostered": 22,
+  "rank_by_pct_rostered": 21,
   "player": "Julian Champagnie",
   "injury": null,
   "nba_team": "SA",
@@ -528,7 +504,7 @@
   "fpts_avg": 22.2
  },
  {
-  "rank_by_pct_rostered": 23,
+  "rank_by_pct_rostered": 22,
   "player": "Saddiq Bey",
   "injury": null,
   "nba_team": "NO",
@@ -552,7 +528,7 @@
   "fpts_avg": 26.0
  },
  {
-  "rank_by_pct_rostered": 24,
+  "rank_by_pct_rostered": 23,
   "player": "Jusuf Nurkic",
   "injury": null,
   "nba_team": "UTAH",
@@ -576,7 +552,7 @@
   "fpts_avg": 28.8
  },
  {
-  "rank_by_pct_rostered": 25,
+  "rank_by_pct_rostered": 24,
   "player": "Andrew Wiggins",
   "injury": null,
   "nba_team": "MIA",
@@ -600,7 +576,7 @@
   "fpts_avg": 15.9
  },
  {
-  "rank_by_pct_rostered": 26,
+  "rank_by_pct_rostered": 25,
   "player": "Jakob Poeltl",
   "injury": null,
   "nba_team": "TOR",
@@ -624,7 +600,7 @@
   "fpts_avg": 21.5
  },
  {
-  "rank_by_pct_rostered": 27,
+  "rank_by_pct_rostered": 26,
   "player": "Peyton Watson",
   "injury": null,
   "nba_team": "CLE",
@@ -648,7 +624,7 @@
   "fpts_avg": 23.4
  },
  {
-  "rank_by_pct_rostered": 28,
+  "rank_by_pct_rostered": 27,
   "player": "Tobias Harris",
   "injury": "O",
   "nba_team": "SA",
@@ -672,7 +648,7 @@
   "fpts_avg": null
  },
  {
-  "rank_by_pct_rostered": 29,
+  "rank_by_pct_rostered": 28,
   "player": "Aaron Gordon",
   "injury": null,
   "nba_team": "DEN",
@@ -696,7 +672,7 @@
   "fpts_avg": 18.8
  },
  {
-  "rank_by_pct_rostered": 30,
+  "rank_by_pct_rostered": 29,
   "player": "Daniel Gafford",
   "injury": null,
   "nba_team": "DAL",
@@ -720,7 +696,7 @@
   "fpts_avg": 24.2
  },
  {
-  "rank_by_pct_rostered": 31,
+  "rank_by_pct_rostered": 30,
   "player": "Myles Turner",
   "injury": "O",
   "nba_team": "MIL",
@@ -744,7 +720,7 @@
   "fpts_avg": 23.1
  },
  {
-  "rank_by_pct_rostered": 32,
+  "rank_by_pct_rostered": 31,
   "player": "Zach Edey",
   "injury": null,
   "nba_team": "MEM",
@@ -768,7 +744,7 @@
   "fpts_avg": 17.0
  },
  {
-  "rank_by_pct_rostered": 33,
+  "rank_by_pct_rostered": 32,
   "player": "Paul Reed",
   "injury": null,
   "nba_team": "DET",
@@ -792,7 +768,7 @@
   "fpts_avg": 27.0
  },
  {
-  "rank_by_pct_rostered": 34,
+  "rank_by_pct_rostered": 33,
   "player": "Jalen Williams",
   "injury": "O",
   "nba_team": "OKC",
@@ -814,6 +790,30 @@
   "pct_change": -0.2,
   "fpts_tot": 67.0,
   "fpts_avg": 22.3
+ },
+ {
+  "rank_by_pct_rostered": 34,
+  "player": "Toumani Camara",
+  "injury": null,
+  "nba_team": "POR",
+  "position": "PF, SF",
+  "status": "FA",
+  "MIN": 30.7,
+  "FGM": 4.5,
+  "FGA": 9.9,
+  "FTM": 1.1,
+  "FTA": 1.4,
+  "3PM": 2.6,
+  "REB": 4.2,
+  "AST": 1.4,
+  "STL": 1.0,
+  "BLK": 0.6,
+  "TO": 3.4,
+  "PTS": 12.6,
+  "pct_rostered": 36.1,
+  "pct_change": 0.8,
+  "fpts_tot": 455.0,
+  "fpts_avg": 20.7
  },
  {
   "rank_by_pct_rostered": 35,
