@@ -2175,6 +2175,59 @@
      "gp": 238
     }
    ]
+  },
+  {
+   "at": "2026-12-08T22:49:47-06:00",
+   "teams": [
+    {
+     "team": "DanKen",
+     "avg": 34.9469,
+     "tot": 8562,
+     "gp": 245
+    },
+    {
+     "team": "ER",
+     "avg": 34.3062,
+     "tot": 8851,
+     "gp": 258
+    },
+    {
+     "team": "Israel Samson",
+     "avg": 40.37,
+     "tot": 9164,
+     "gp": 227
+    },
+    {
+     "team": "Naim Merlon",
+     "avg": 37.3913,
+     "tot": 9460,
+     "gp": 253
+    },
+    {
+     "team": "Omer's Team",
+     "avg": 33.6789,
+     "tot": 7342,
+     "gp": 218
+    },
+    {
+     "team": "Team Mamba Mentality",
+     "avg": 33.1787,
+     "tot": 6868,
+     "gp": 207
+    },
+    {
+     "team": "Team The Mushroom",
+     "avg": 35.5607,
+     "tot": 8499,
+     "gp": 239
+    },
+    {
+     "team": "The Pigs orsurf",
+     "avg": 38.6151,
+     "tot": 9229,
+     "gp": 239
+    }
+   ]
   }
  ]
 }
