@@ -500,8 +500,8 @@
   "PTS": 10.1,
   "pct_rostered": 47.5,
   "pct_change": 0.4,
-  "fpts_tot": 303.0,
-  "fpts_avg": 14.4
+  "fpts_tot": 299.0,
+  "fpts_avg": 14.2
  },
  {
   "rank_by_pct_rostered": 22,
@@ -732,7 +732,7 @@
   "FTM": 1.0,
   "FTA": 1.6,
   "3PM": 0.7,
-  "REB": 8.4,
+  "REB": 8.6,
   "AST": 7.7,
   "STL": 1.1,
   "BLK": 0.0,
@@ -740,8 +740,8 @@
   "PTS": 8.3,
   "pct_rostered": 36.1,
   "pct_change": -1.3,
-  "fpts_tot": 223.0,
-  "fpts_avg": 31.9
+  "fpts_tot": 224.0,
+  "fpts_avg": 32.0
  },
  {
   "rank_by_pct_rostered": 32,
@@ -860,8 +860,8 @@
   "PTS": 12.2,
   "pct_rostered": 33.7,
   "pct_change": 0.8,
-  "fpts_tot": 514.0,
-  "fpts_avg": 20.6
+  "fpts_tot": 512.0,
+  "fpts_avg": 20.5
  },
  {
   "rank_by_pct_rostered": 37,
@@ -990,22 +990,22 @@
   "nba_team": "ATL",
   "position": "SG, SF",
   "status": "FA",
-  "MIN": 25.8,
-  "FGM": 5.3,
-  "FGA": 11.9,
+  "MIN": 25.9,
+  "FGM": 5.4,
+  "FGA": 12.1,
   "FTM": 0.5,
   "FTA": 0.8,
-  "3PM": 2.7,
+  "3PM": 2.8,
   "REB": 3.3,
   "AST": 2.2,
   "STL": 0.9,
   "BLK": 0.3,
   "TO": 1.6,
-  "PTS": 13.8,
+  "PTS": 14.0,
   "pct_rostered": 30.9,
   "pct_change": -0.7,
-  "fpts_tot": 580.0,
-  "fpts_avg": 24.2
+  "fpts_tot": 585.0,
+  "fpts_avg": 24.4
  },
  {
   "rank_by_pct_rostered": 43,
@@ -1710,7 +1710,7 @@
   "nba_team": "DEN",
   "position": "SF, PF",
   "status": "FA",
-  "MIN": 28.2,
+  "MIN": 28.3,
   "FGM": 4.4,
   "FGA": 10.1,
   "FTM": 1.6,
@@ -1724,8 +1724,8 @@
   "PTS": 12.4,
   "pct_rostered": 11.4,
   "pct_change": -0.2,
-  "fpts_tot": 472.0,
-  "fpts_avg": 23.6
+  "fpts_tot": 474.0,
+  "fpts_avg": 23.7
  },
  {
   "rank_by_pct_rostered": 73,
@@ -1908,7 +1908,7 @@
   "FTM": 1.0,
   "FTA": 1.2,
   "3PM": 2.2,
-  "REB": 3.7,
+  "REB": 3.6,
   "AST": 1.8,
   "STL": 0.6,
   "BLK": 0.3,
@@ -1916,7 +1916,7 @@
   "PTS": 12.3,
   "pct_rostered": 8.2,
   "pct_change": -0.1,
-  "fpts_tot": 554.0,
+  "fpts_tot": 553.0,
   "fpts_avg": 21.3
  },
  {
@@ -2286,22 +2286,22 @@
   "nba_team": "UTAH",
   "position": "SG, SF",
   "status": "FA",
-  "MIN": 14.2,
+  "MIN": 14.6,
   "FGM": 2.8,
-  "FGA": 6.4,
+  "FGA": 6.6,
   "FTM": 0.8,
   "FTA": 1.0,
   "3PM": 0.8,
-  "REB": 1.4,
-  "AST": 2.0,
+  "REB": 1.6,
+  "AST": 2.2,
   "STL": 0.4,
   "BLK": 0.2,
   "TO": 1.0,
   "PTS": 7.2,
   "pct_rostered": 5.8,
   "pct_change": -0.1,
-  "fpts_tot": 64.0,
-  "fpts_avg": 12.8
+  "fpts_tot": 66.0,
+  "fpts_avg": 13.2
  },
  {
   "rank_by_pct_rostered": 97,
@@ -2576,7 +2576,7 @@
   "status": "FA",
   "MIN": 23.4,
   "FGM": 2.8,
-  "FGA": 6.3,
+  "FGA": 6.4,
   "FTM": 1.1,
   "FTA": 1.4,
   "3PM": 0.6,
@@ -2588,8 +2588,8 @@
   "PTS": 7.2,
   "pct_rostered": 4.5,
   "pct_change": -0.5,
-  "fpts_tot": 356.0,
-  "fpts_avg": 17.8
+  "fpts_tot": 359.0,
+  "fpts_avg": 17.9
  },
  {
   "rank_by_pct_rostered": 109,
@@ -2622,22 +2622,22 @@
   "nba_team": "UTAH",
   "position": "C",
   "status": "FA",
-  "MIN": 19.4,
-  "FGM": 3.2,
-  "FGA": 4.7,
-  "FTM": 0.8,
-  "FTA": 1.4,
+  "MIN": 18.4,
+  "FGM": 3.1,
+  "FGA": 4.4,
+  "FTM": 0.7,
+  "FTA": 1.3,
   "3PM": 0.4,
-  "REB": 6.2,
+  "REB": 5.8,
   "AST": 0.9,
   "STL": 0.3,
-  "BLK": 1.5,
-  "TO": 2.1,
-  "PTS": 7.6,
+  "BLK": 1.4,
+  "TO": 1.9,
+  "PTS": 7.2,
   "pct_rostered": 4.4,
   "pct_change": -0.1,
   "fpts_tot": 348.0,
-  "fpts_avg": 20.5
+  "fpts_avg": 19.3
  },
  {
   "rank_by_pct_rostered": 111,
