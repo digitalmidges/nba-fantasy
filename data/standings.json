@@ -5,7 +5,7 @@
    "team": "Naim Merlon",
    "owner": "Meir Naim",
    "season_points_TOT": 9886,
-   "chg": 389,
+   "chg": 0,
    "GP": 264,
    "moves": 3,
    "points_by_stat": {
@@ -52,13 +52,13 @@
    "rank": 2,
    "team": "Israel Samson",
    "owner": "Asaf Samson",
-   "season_points_TOT": 9609,
-   "chg": 379,
+   "season_points_TOT": 9608,
+   "chg": 0,
    "GP": 238,
    "moves": 12,
    "points_by_stat": {
     "FGM": 3454,
-    "FGA": -3538,
+    "FGA": -3539,
     "FTM": 862,
     "FTA": -1092,
     "3PM": 412,
@@ -71,7 +71,7 @@
    },
    "raw_stats": {
     "FGM": 1727,
-    "FGA": 3538,
+    "FGA": 3539,
     "FTM": 862,
     "FTA": 1092,
     "3PM": 412,
@@ -101,7 +101,7 @@
    "team": "The Pigs orsurf",
    "owner": "Or Frydman",
    "season_points_TOT": 9572,
-   "chg": 259,
+   "chg": 0,
    "GP": 249,
    "moves": 10,
    "points_by_stat": {
@@ -149,7 +149,7 @@
    "team": "ER",
    "owner": "Eliro Rha",
    "season_points_TOT": 9259,
-   "chg": 271,
+   "chg": 0,
    "GP": 271,
    "moves": 9,
    "points_by_stat": {
@@ -196,8 +196,8 @@
    "rank": 5,
    "team": "DanKen",
    "owner": "Dan Frydman",
-   "season_points_TOT": 9004,
-   "chg": 414,
+   "season_points_TOT": 9002,
+   "chg": 0,
    "GP": 256,
    "moves": 28,
    "points_by_stat": {
@@ -210,7 +210,7 @@
     "AST": 2388,
     "STL": 1184,
     "BLK": 568,
-    "TO": -1322,
+    "TO": -1324,
     "PTS": 4886
    },
    "raw_stats": {
@@ -223,7 +223,7 @@
     "AST": 1194,
     "STL": 296,
     "BLK": 142,
-    "TO": 661,
+    "TO": 662,
     "PTS": 4886
    },
    "stat_points_rank": {
@@ -245,7 +245,7 @@
    "team": "Team The Mushroom",
    "owner": "The Mushroom",
    "season_points_TOT": 8845,
-   "chg": 295,
+   "chg": 0,
    "GP": 249,
    "moves": 10,
    "points_by_stat": {
@@ -292,8 +292,8 @@
    "rank": 7,
    "team": "Omer's Team",
    "owner": "Omer Bar Oz",
-   "season_points_TOT": 7653,
-   "chg": 311,
+   "season_points_TOT": 7649,
+   "chg": 0,
    "GP": 228,
    "moves": 5,
    "points_by_stat": {
@@ -305,7 +305,7 @@
     "REB": 1378,
     "AST": 1702,
     "STL": 892,
-    "BLK": 548,
+    "BLK": 544,
     "TO": -1062,
     "PTS": 4350
    },
@@ -318,7 +318,7 @@
     "REB": 1378,
     "AST": 851,
     "STL": 223,
-    "BLK": 137,
+    "BLK": 136,
     "TO": 531,
     "PTS": 4350
    },
@@ -341,7 +341,7 @@
    "team": "Team Mamba Mentality",
    "owner": "Itay Funt",
    "season_points_TOT": 7120,
-   "chg": 174,
+   "chg": 0,
    "GP": 215,
    "moves": 24,
    "points_by_stat": {
@@ -388,5 +388,5 @@
  "note": "Season-long POINTS league",
  "season": 2027,
  "source_url": "https://fantasy.espn.com/basketball/league/standings?leagueId=683874011",
- "scraped_at": "2026-12-11T22:55:57-06:00"
+ "scraped_at": "2026-12-12T22:49:44-06:00"
 }
