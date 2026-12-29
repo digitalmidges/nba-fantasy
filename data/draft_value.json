@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T22:53:06-06:00",
+ "generated_at": "2026-12-28T22:55:16-06:00",
  "avg_min_gp": 3,
  "method": "Two standalone metrics. Total: production rank is season fantasy points among drafted players who have played; value = overall pick # minus that rank. Avg: production rank is fantasy points per game among drafted players with at least 3 games (GP is season points \u00f7 points-per-game, rounded); value uses that rank. Positive value = outperforming the draft slot. STEAL = round 4 or later and a top-20 producer on that metric, or value +40 and up. BUST = rounds 1\u20133 and value \u221225 or worse. Players with no games are excluded from both ranks. Players under the Avg game floor are excluded from Avg ranks only. A legacy prod_rank that averages the two ranks is still emitted for older page shells.",
  "picks": [
