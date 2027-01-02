@@ -107,7 +107,7 @@
   "draft_pick": 39,
   "draft_round": 5,
   "drafted_by": "Team Mamba Mentality",
-  "MIN": 30.5,
+  "MIN": 30.6,
   "FGM": 5.0,
   "FGA": 12.0,
   "FTM": 1.9,
@@ -118,11 +118,11 @@
   "STL": 1.2,
   "BLK": 0.7,
   "TO": 1.8,
-  "PTS": 13.9,
+  "PTS": 14.0,
   "pct_rostered": 93.8,
   "pct_change": 0.1,
-  "fpts_tot": 1017.0,
-  "fpts_avg": 31.8
+  "fpts_tot": 1021.0,
+  "fpts_avg": 31.9
  },
  {
   "player": "Onyeka Okongwu",
@@ -2557,7 +2557,7 @@
   "draft_pick": 50,
   "draft_round": 7,
   "drafted_by": "Omer's Team",
-  "MIN": 31.8,
+  "MIN": 31.9,
   "FGM": 5.6,
   "FGA": 13.6,
   "FTM": 3.5,
@@ -2571,7 +2571,7 @@
   "PTS": 18.4,
   "pct_rostered": 85.0,
   "pct_change": 0.4,
-  "fpts_tot": 593.0,
+  "fpts_tot": 592.0,
   "fpts_avg": 31.2
  },
  {
